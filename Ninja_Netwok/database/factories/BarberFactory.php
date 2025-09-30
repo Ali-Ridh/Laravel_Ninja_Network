@@ -2,6 +2,7 @@
 
 namespace Database\Factories;
 
+use App\Models\Barbershop;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
 /**
@@ -20,6 +21,7 @@ class BarberFactory extends Factory
             'Name' => $this->faker->name(),
             'Job' => fake()->jobTitle(),
             'Age' => $this->faker->numberBetween(20, 60),
+            'barbershop_id' => Barbershop::inRandomOrder()->first()->id,
         ];
     }
 }

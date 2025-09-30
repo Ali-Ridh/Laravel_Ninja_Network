@@ -17,6 +17,7 @@ return new class extends Migration
             $table->string('Name');
             $table->string('Job');
             $table->integer('Age');
+            $table->foreignId('barbershop_id')->constrained()->onDelete('cascade');
         });
     }
 

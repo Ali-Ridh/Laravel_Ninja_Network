@@ -9,3 +9,4 @@ Route::get('/', function () {
 Route::get('/Barbers', [BarberController::class, 'index'])->name('barbers.index');
 Route::get('/Barbers/Create', [BarberController::class, 'create'])->name('barbers.create');
 Route::get('/Barbers/{id}', [BarberController::class, 'show'])->name('barbers.show');
+Route::post('/Barbers', [BarberController::class, 'store'])->name('barbers.store');

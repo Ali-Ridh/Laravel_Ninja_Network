@@ -4,7 +4,12 @@
     <p></p>
         <ul>
         @foreach($barbers as $barber)
-            <li><a href="{{ route('barbers.show', $barber->id) }}">{{ $barber->Name }}</a></li>
+            <li>
+                <a href="{{ route('barbers.show', $barber->id) }}">
+                    {{ $barber->Name }} 
+                </a>
+                <p>Location: {{ $barber->barbershop->Name }}</p>
+            </li>
         @endforeach
         </ul>
     <p>{{ $barbers->links() }}</p>
