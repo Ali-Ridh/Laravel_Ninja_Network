@@ -34,4 +34,9 @@ class BarberController extends Controller
         Barber::create($request->all());
         return redirect()->route('barbers.index')->with('success', 'Barber created successfully!');
     }
+    public function destroy(Barber $barber) {
+        $barber = Barber::findOrFail($id);
+        $barber->delete();
+        return redirect()->route('barbers.index')->with('success', 'Barber deleted successfully!');
+    }
 }

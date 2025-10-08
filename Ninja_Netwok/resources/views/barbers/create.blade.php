@@ -45,6 +45,15 @@
   <button type="submit" class="btn mt-4">Register Barber</button>
 
   <!-- validation errors -->
-  
+  @if ($errors->any())
+      <div class="alert alert-danger mt-4">
+          <ul>
+              @foreach ($errors->all() as $error)
+                  <li>{{ $error }}</li>
+              @endforeach
+          </ul>
+      </div>
+  @endif
+
 </form>
 </x-layout>
